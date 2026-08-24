@@ -60,7 +60,7 @@ class _HomePageContentState extends State<HomePageContent> {
                   horizontal: 10,
                 ),
                 child: const Text(
-                  'Categories',
+                  'Kategoreys',
                   style: TextStyle(
                     fontSize: 25,
                     fontWeight: FontWeight.bold,
@@ -76,7 +76,7 @@ class _HomePageContentState extends State<HomePageContent> {
                   horizontal: 10,
                 ),
                 child: const Text(
-                  'Best Selling',
+                  'Best Mewing',
                   style: TextStyle(
                     fontSize: 25,
                     fontWeight: FontWeight.bold,
